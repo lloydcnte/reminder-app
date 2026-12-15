@@ -1,3 +1,15 @@
-# Default ignored files
-/shelf/
-/.idea/workspace.xml
+
+# Gradle
+.gradle/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Local configuration
+local.properties
+
+# Native build
+.cxx/
+.externalNativeBuild/
